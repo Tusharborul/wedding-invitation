@@ -701,7 +701,7 @@ function App() {
           </div>
           <div className="mandap-content reveal">
             <span className="eyebrow">With open hearts, we invite you</span>
-            <h2>The Royal <span>Wedding</span></h2>
+            <h2>A Day <span>to Remember</span></h2>
             <div className="mandap-monogram">A <i>&amp;</i> P</div>
             <p className="mandap-couple">Ankit <i>&amp;</i> Pratiksha</p>
             <div className="mandap-details">
