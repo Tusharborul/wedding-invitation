@@ -721,21 +721,35 @@ function App() {
         <section className="chapter location-chapter" id="location">
           <SectionTitle eyebrow="The beginning of a beautiful new chapter">Join us at our wedding</SectionTitle>
           <div className="venue-layout">
-            <div className="marble-map reveal" role="img" aria-label="Decorative illustrated map marking our wedding venue">
-              <div className="map-garden garden-one" />
-              <div className="map-garden garden-two" />
-              <div className="map-path map-path-one" />
-              <div className="map-path map-path-two" />
-              <div className="map-path map-path-three" />
-              <div className="map-building map-home">
-                <span /><span /><span /><i />
-              </div>
-              <div className="map-building map-hall">
-                <span /><span /><span /><i />
-              </div>
-              <div className="map-building map-pavilion"><span /><i /></div>
-              <div className="map-tree tree-one">✿</div><div className="map-tree tree-two">✿</div>
-              <div className="map-tree tree-three">✿</div><div className="map-tree tree-four">✿</div>
+            <div className="marble-map reveal" role="img" aria-label="Stylized map of the wedding venue on Jintur Road, Parbhani">
+              <svg className="map-art" viewBox="0 0 700 600" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                <rect width="700" height="600" fill="#f1eee2" />
+                <path className="map-park" d="M0 38C57 52 88 17 147 26c51 8 77 48 63 91-12 38-62 62-113 47C40 149 3 118 0 38Z" />
+                <path className="map-park" d="M492 420c42-35 104-30 151 1 34 22 44 68 25 116-38 35-91 37-132 11-47-30-64-81-44-128Z" />
+                <path className="map-water" d="M615-20c-36 83-27 144 11 199s36 101 5 154" />
+                <g className="map-blocks">
+                  <rect x="44" y="210" width="92" height="48" rx="8" />
+                  <rect x="151" y="194" width="76" height="52" rx="8" />
+                  <rect x="33" y="286" width="73" height="45" rx="8" />
+                  <rect x="500" y="78" width="105" height="49" rx="8" />
+                  <rect x="526" y="151" width="86" height="43" rx="8" />
+                  <rect x="520" y="286" width="104" height="50" rx="8" />
+                  <rect x="82" y="411" width="95" height="48" rx="8" />
+                  <rect x="190" y="442" width="79" height="44" rx="8" />
+                  <rect x="431" y="495" width="77" height="39" rx="8" />
+                </g>
+                <g className="map-streets">
+                  <path className="map-road map-road-main" d="M-28 516C112 494 194 420 300 342s194-136 443-210" />
+                  <path className="map-road map-road-secondary" d="M-25 165c138-21 234 3 341 65s204 105 420 104" />
+                  <path className="map-road map-road-secondary" d="M-22 356c141-33 225-5 337 48s223 78 415 88" />
+                  <path className="map-road map-road-secondary" d="M207-18c7 121 83 187 201 236s176 137 164 402" />
+                </g>
+                <path className="map-road-center" d="M-28 516C112 494 194 420 300 342s194-136 443-210" />
+                <path className="map-route" d="M62 501c94-32 155-90 238-148s83-53 105-80" />
+                <text className="map-region" x="38" y="185">PARBHANI</text>
+                <text className="map-road-name" x="170" y="420" transform="rotate(-34 170 420)">JINTUR ROAD</text>
+                <text className="map-park-name" x="517" y="531">GARDENS</text>
+              </svg>
               <a
                 className="map-pin"
                 href={WEDDING.mapsUrl}
@@ -747,7 +761,6 @@ function App() {
               </a>
               <span className="map-label">Shri Hari Mangal Karyalaya</span>
               <span className="map-north">N <ArrowDown size={12} /></span>
-              <span className="map-road-label">JINTUR ROAD</span>
               <span className="map-scale">✳ &nbsp; PARBHANI &nbsp; ✳</span>
             </div>
             <div className="venue-details reveal">

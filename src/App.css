@@ -295,8 +295,9 @@
   gap: 13px;
   margin-top: 10px;
   color: #f3dcad;
-  font-size: 12px;
-  letter-spacing: .18em;
+  font-size: clamp(12px, .9vw, 14px);
+  letter-spacing: .17em;
+  text-shadow: 0 2px 10px rgb(35 3 12 / 42%);
 }
 
 .hero-date i {
@@ -1725,105 +1726,41 @@
   aspect-ratio: 1.16;
   overflow: hidden;
   border: 1px solid #b99a5f;
-  background:
-    radial-gradient(ellipse at 21% 36%, rgb(197 180 154 / 36%), transparent 18%),
-    radial-gradient(ellipse at 76% 70%, rgb(216 195 164 / 38%), transparent 21%),
-    repeating-linear-gradient(135deg, transparent 0 22px, rgb(182 162 124 / 7%) 23px, transparent 24px 44px),
-    linear-gradient(145deg, #fffaf0, #e9dcc8);
+  background: #f1eee2;
   box-shadow: 0 18px 45px rgb(73 38 33 / 10%), inset 0 0 0 7px #f7efdf, inset 0 0 0 8px rgb(178 142 78 / 43%);
   isolation: isolate;
 }
 
 .marble-map::before {
   position: absolute;
-  z-index: -1;
-  inset: 17px;
+  z-index: 2;
+  inset: 15px;
   content: '';
   border: 1px solid rgb(171 139 81 / 39%);
-}
-
-.marble-map::after {
-  position: absolute;
-  z-index: -1;
-  inset: -30%;
-  content: '';
-  transform: rotate(-26deg);
-  background: linear-gradient(90deg, transparent 48%, rgb(176 159 129 / 10%) 49%, transparent 50%);
   pointer-events: none;
 }
 
-.map-garden {
+.map-art {
   position: absolute;
-  border: 1px solid rgb(151 119 83 / 49%);
-  border-radius: 50%;
-  background:
-    radial-gradient(circle, rgb(151 95 76 / 28%) 1px, transparent 2px) 0 0 / 8px 8px,
-    rgb(229 204 174 / 39%);
+  z-index: 0;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
 }
 
-.garden-one { top: 12%; left: 8%; width: 26%; height: 30%; }
-.garden-two { right: 10%; bottom: 9%; width: 31%; height: 23%; transform: rotate(-24deg); }
+.map-art .map-park { fill: #e5eadb; stroke: #d0dcc9; stroke-width: 2; }
+.map-art .map-water { fill: none; stroke: #dce9e7; stroke-width: 28; stroke-linecap: round; }
+.map-art .map-blocks rect { fill: #e9e2d3; stroke: #d8ccb7; stroke-width: 1.5; }
 
-.map-path { position: absolute; border: 1px solid rgb(181 149 88 / 72%); border-radius: 50%; pointer-events: none; }
-.map-path-one { top: 14%; left: 8%; width: 84%; height: 74%; transform: rotate(26deg); }
-.map-path-two { top: 23%; left: 16%; width: 68%; height: 52%; transform: rotate(-16deg); }
-.map-path-three {
-  top: 49%;
-  left: 16%;
-  width: 73%;
-  height: 1px;
-  transform: rotate(-36deg);
-  border: 0;
-  border-top: 1px dashed #ac8750;
-  transform-origin: left;
-}
-
-.map-building {
-  position: absolute;
-  display: flex;
-  align-items: center;
-  justify-content: space-around;
-  border: 1px solid #a27f4d;
-  background: linear-gradient(150deg, #f4e5c6, #c9b38a);
-  box-shadow: 2px 3px 0 rgb(119 87 43 / 22%);
-}
-
-.map-building::before {
-  position: absolute;
-  top: -9px;
-  left: -3px;
-  width: calc(100% + 6px);
-  height: 9px;
-  content: '';
-  border: 1px solid #b08a50;
-  background: linear-gradient(#f4e4c3, #c7aa73);
-}
-
-.map-building > span { width: 14%; height: 50%; border: 1px solid #a07d49; border-radius: 50% 50% 0 0; background: #8c5660; }
-.map-building > i { position: absolute; right: 7px; bottom: 0; left: 7px; height: 37%; border: 1px solid #ad8950; border-bottom: 0; border-radius: 50% 50% 0 0; background: #794451; }
-.map-home { top: 24%; left: 55%; width: 28%; height: 19%; }
-.map-hall { right: 17%; bottom: 19%; width: 37%; height: 21%; }
-.map-pavilion { top: 55%; left: 21%; width: 18%; height: 16%; transform: scale(.8); }
-.map-pavilion > i { right: 29%; left: 29%; }
-
-.map-tree {
-  position: absolute;
-  display: grid;
-  width: 31px;
-  height: 31px;
-  place-items: center;
-  color: #91644f;
-  border: 1px solid rgb(142 91 74 / 45%);
-  border-radius: 50%;
-  background: radial-gradient(circle at 35% 30%, #f1ddc6, #af806d 80%);
-  box-shadow: 0 2px 4px rgb(73 70 44 / 16%);
-  font-size: 12px;
-}
-
-.tree-one { top: 17%; right: 20%; }
-.tree-two { top: 61%; right: 12%; }
-.tree-three { bottom: 14%; left: 18%; }
-.tree-four { top: 40%; left: 11%; }
+.map-art .map-road { fill: none; stroke: #fffdf7; stroke-linecap: round; stroke-linejoin: round; filter: drop-shadow(0 2px 2px rgb(128 107 75 / 19%)); }
+.map-art .map-road-main { stroke-width: 42; }
+.map-art .map-road-secondary { stroke-width: 25; }
+.map-art .map-road-center { fill: none; stroke: #d2bb87; stroke-width: 2; stroke-dasharray: 3 13; }
+.map-art .map-route { fill: none; stroke: #a34b50; stroke-width: 4; stroke-linecap: round; stroke-dasharray: 2 10; }
+.map-art .map-road-name,
+.map-art .map-park-name { fill: #8a785b; font-family: var(--sans); font-size: 11px; letter-spacing: 2px; }
+.map-art .map-park-name { fill: #87917c; font-size: 10px; letter-spacing: 3px; }
 
 .map-pin {
   position: absolute;
@@ -1854,19 +1791,21 @@
 
 .map-label {
   position: absolute;
+  z-index: 4;
   top: calc(46% - 28px);
   left: calc(56% + 28px);
-  padding: 4px 7px;
+  padding: 7px 10px;
   color: #5b423d;
-  background: rgb(255 249 237 / 86%);
-  font-size: 7px;
-  letter-spacing: .04em;
+  border: 1px solid rgb(178 142 78 / 54%);
+  background: #fffaf0;
+  box-shadow: 0 4px 12px rgb(85 60 34 / 12%);
+  font-size: 9px;
+  letter-spacing: .02em;
   white-space: nowrap;
 }
 
 .map-north { position: absolute; top: 20px; right: 25px; display: flex; flex-direction: column; align-items: center; gap: 2px; color: #947748; font-family: var(--serif); font-size: 10px; }
 .map-north svg { transform: rotate(180deg); }
-.map-road-label { position: absolute; bottom: 17%; left: 43%; transform: rotate(-30deg); color: #988b70; font-size: 7px; letter-spacing: .18em; }
 .map-scale { position: absolute; bottom: 20px; left: 50%; transform: translateX(-50%); color: #9c804f; font-size: 7px; letter-spacing: .15em; white-space: nowrap; }
 
 .venue-details { position: relative; max-width: 410px; }
@@ -2366,6 +2305,7 @@
   .location-chapter { padding-top: 79px; }
   .venue-layout { grid-template-columns: minmax(0, 1fr); gap: 32px; }
   .marble-map { width: min(475px, 100%); margin: 0 auto; }
+  .map-label { top: calc(46% - 46px); left: 50%; max-width: 82%; transform: translateX(-50%); white-space: normal; text-align: center; }
   .venue-details { width: min(475px, 100%); margin: 0 auto; text-align: center; }
   .venue-pin-ornament { margin-right: auto; margin-left: auto; }
   .venue-details .copy-address { margin-left: 6px; }
