@@ -765,7 +765,7 @@ function SceneCamera({ motion }) {
     const travel = motion.current.camera
     const depth = compact ? 13 + travel * 3 : 13.3 + travel * 4
     camera.position.set(0, 4.8 + travel * 0.4, depth)
-    camera.lookAt(0, 1.45 + travel * (compact ? 1.2 : 0.45), -0.15)
+    camera.lookAt(0, 1.45 + travel * 1.2, -0.15)
   })
   return null
 }

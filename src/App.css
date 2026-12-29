@@ -253,7 +253,7 @@
 .hero-copy {
   position: absolute;
   z-index: 4;
-  top: clamp(91px, 13svh, 128px);
+  top: clamp(68px, 7.8svh, 88px);
   left: 50%;
   width: min(92%, 760px);
   transform: translateX(-50%);
@@ -271,10 +271,10 @@
   margin: 9px 0 0;
   color: #fff8e7;
   font-family: var(--serif);
-  font-size: clamp(54px, 7.4vw, 83px);
+  font-size: clamp(48px, 4.6vw, 72px);
   font-weight: 400;
   letter-spacing: -.035em;
-  line-height: .87;
+  line-height: .92;
   text-shadow: 0 4px 34px rgb(35 3 12 / 34%);
 }
 
@@ -293,10 +293,10 @@
   align-items: center;
   justify-content: center;
   gap: 13px;
-  margin-top: 13px;
+  margin-top: 10px;
   color: #f3dcad;
-  font-size: 9px;
-  letter-spacing: .28em;
+  font-size: 12px;
+  letter-spacing: .18em;
 }
 
 .hero-date i {
